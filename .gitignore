@@ -1,0 +1,24 @@
+# Build output
+/bin/
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Runtime output
+/.adb-mcp/
+/temp/
+
+# Local configuration
+adb-mcp.config.json
+
+# Go workspace/cache files
+/vendor/
+*.test
+coverage.out
+
+# Editors and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
