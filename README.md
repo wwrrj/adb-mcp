@@ -97,7 +97,7 @@ If `adb` is not in `PATH`, create `adb-mcp.config.json` in one of these location
 - Same directory as the executable
 - `~/.adb-mcp/config.json`
 
-Example:
+You can start from [adb-mcp.config.example.json](./adb-mcp.config.example.json). Example:
 
 ```json
 {

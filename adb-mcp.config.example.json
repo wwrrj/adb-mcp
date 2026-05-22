@@ -1,0 +1,10 @@
+{
+  "adbPath": "adb",
+  "outputDir": ".adb-mcp",
+  "defaultTimeoutMs": 10000,
+  "maxLogcatLines": 5000,
+  "maxInlineLogcatBytes": 131072,
+  "maxScreenrecordDurationSec": 180,
+  "allowDangerousCommands": false,
+  "allowSystemPackageActions": false
+}
